@@ -1,0 +1,46 @@
+infos:
+	L: Valor Máximo da tolerancia entre as posições	
+	
+	S: Numero de posições a serem analisadas se estão dentro da tolerancia L
+	
+	Condições para candidatos validos:
+		[CONDIÇÃO 1] Deve existir S posições com diferença menor ou igual a L
+		
+		[CONDIÇÃO 2] Diferença absoluta entre as posições especificadas na entrada deve ser >= L
+		
+	Caso as duas regras acima forem compridas o programa deve ler dados:
+		Primeira linha: um número real representando L.
+	
+		Segunda linha: um número inteiro representando S.
+		
+		Terceira linha: uma sequência de números inteiros separados por espaço, correspondentes às posições específicas que devem ser obrigatoriamente verificadas (valores entre 1 e 10, sendo 1 a primeira posição da lista).
+		
+		Quarta linha: dez números reais separados por espaço, representando a lista de características da imagem de consulta.
+		
+		Quinta linha: um número inteiro N, indicando a quantidade de candidatos a serem analisados.
+		
+		Próximas N linhas: representação de cada candidato (do candidato 1 ao candidato N), sendo que cada linha contém dez números reais separados por espaço.
+		
+obs:
+	utilizar diferença_geral como lista e criar um loop que percorra a mesma com um bloco condicional (dentro do loop) que verifique caso os itens da lista posicao atendem as condições
+	
+	Saida:
+		informar os candidatos correspondentes a imagem em ordem de entrada. Caso nenhum satisfazer os critérios imprima "Nenhum candidato identificado."
+
+------------------------------------------------------------------------------------------
+
+Algoritmo:
+	ENTRADA:
+		Tolerancia máxima (float)
+		Posições para [CONDIÇÃO 2]
+		Sequencia dos indices das posições a serem verificadas
+		Sequencia de 10 numeros reais (elementos da lista da imagem)
+		Quantidade de candidatos (int)
+		Proximas linhas com as caracteristicas de cada candidato
+		
+	CORPO:
+		
+ com as condições [CONDIÇÃO 1] e [CONDIÇÃO 2]
+		
+	SAIDA:
+		Imprimir em ordem de entrada todos os candidatos que passaram pelas condições [CONDIÇÃO 1] e [CONDIÇÃO 2]
